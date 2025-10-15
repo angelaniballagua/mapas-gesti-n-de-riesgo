@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cd12a7a14248e793c13f891d8aa297b0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cd12a7a14248e793c13f891d8aa297b0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cd12a7a14248e793c13f891d8aa297b0 = L.map(
+                "map_cd12a7a14248e793c13f891d8aa297b0",
+                {
+                    center: [5.0, -75.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 3,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0ac2e5d669c419a7bb1a27e25bc5d1b4 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+            var marker_2700dfc67350598a9c7132070686ba47 = L.marker(
+                [-34.61, -58.38],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_6e57c1676755baa73263798b798507dc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e517b5fb918b385d421124eb26e4e31c = $(`<div id="html_e517b5fb918b385d421124eb26e4e31c" style="width: 100.0%; height: 100.0%;"><b>Argentina</b><br>Sistema Nacional para la Gestión Integral del Riesgo y la Protección Civil<br><i>SINAGIR</i></div>`)[0];
+            popup_6e57c1676755baa73263798b798507dc.setContent(html_e517b5fb918b385d421124eb26e4e31c);
+        
+
+        marker_2700dfc67350598a9c7132070686ba47.bindPopup(popup_6e57c1676755baa73263798b798507dc)
+        ;
+
+        
+    
+    
+            marker_2700dfc67350598a9c7132070686ba47.bindTooltip(
+                `<div>
+                     Argentina
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_22fbc4aaede8ceb5f017d112a34a9542 = L.marker(
+                [-16.5, -68.15],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_e6c6b39cb60c6d71aed5cf7913a33818 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7aa69874af9f489669b3973340feaccf = $(`<div id="html_7aa69874af9f489669b3973340feaccf" style="width: 100.0%; height: 100.0%;"><b>Bolivia</b><br>Viceministerio de Defensa Civil<br><i>VIDECI</i></div>`)[0];
+            popup_e6c6b39cb60c6d71aed5cf7913a33818.setContent(html_7aa69874af9f489669b3973340feaccf);
+        
+
+        marker_22fbc4aaede8ceb5f017d112a34a9542.bindPopup(popup_e6c6b39cb60c6d71aed5cf7913a33818)
+        ;
+
+        
+    
+    
+            marker_22fbc4aaede8ceb5f017d112a34a9542.bindTooltip(
+                `<div>
+                     Bolivia
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b8a5c5bedb90d8272fba5625538d73d8 = L.marker(
+                [-15.78, -47.93],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_c1a562370dffc608fa67b05bd09997a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_50d0641547b31eb6ac3f1ccdfcbc9584 = $(`<div id="html_50d0641547b31eb6ac3f1ccdfcbc9584" style="width: 100.0%; height: 100.0%;"><b>Brasil</b><br>Secretaria Nacional de Proteção e Defesa Civil<br><i>SEDEC/MDR</i></div>`)[0];
+            popup_c1a562370dffc608fa67b05bd09997a2.setContent(html_50d0641547b31eb6ac3f1ccdfcbc9584);
+        
+
+        marker_b8a5c5bedb90d8272fba5625538d73d8.bindPopup(popup_c1a562370dffc608fa67b05bd09997a2)
+        ;
+
+        
+    
+    
+            marker_b8a5c5bedb90d8272fba5625538d73d8.bindTooltip(
+                `<div>
+                     Brasil
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0e38631097b921987a08899d26d5e3a4 = L.marker(
+                [-33.45, -70.67],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_f5d12f563461187f4314b7dae0f1f716 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b552bbdefa0e1567ea5823be25075a46 = $(`<div id="html_b552bbdefa0e1567ea5823be25075a46" style="width: 100.0%; height: 100.0%;"><b>Chile</b><br>Servicio Nacional de Prevención y Respuesta ante Desastres<br><i>SENAPRED</i></div>`)[0];
+            popup_f5d12f563461187f4314b7dae0f1f716.setContent(html_b552bbdefa0e1567ea5823be25075a46);
+        
+
+        marker_0e38631097b921987a08899d26d5e3a4.bindPopup(popup_f5d12f563461187f4314b7dae0f1f716)
+        ;
+
+        
+    
+    
+            marker_0e38631097b921987a08899d26d5e3a4.bindTooltip(
+                `<div>
+                     Chile
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2f8a15b07ec107f8d94afe132fc5ed68 = L.marker(
+                [4.71, -74.07],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_b1e7ad838712c0187a27342f17ef33c9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d2fc84c4ecbfc2f94e12f249c7fe3ee3 = $(`<div id="html_d2fc84c4ecbfc2f94e12f249c7fe3ee3" style="width: 100.0%; height: 100.0%;"><b>Colombia</b><br>Unidad Nacional para la Gestión del Riesgo de Desastres<br><i>UNGRD</i></div>`)[0];
+            popup_b1e7ad838712c0187a27342f17ef33c9.setContent(html_d2fc84c4ecbfc2f94e12f249c7fe3ee3);
+        
+
+        marker_2f8a15b07ec107f8d94afe132fc5ed68.bindPopup(popup_b1e7ad838712c0187a27342f17ef33c9)
+        ;
+
+        
+    
+    
+            marker_2f8a15b07ec107f8d94afe132fc5ed68.bindTooltip(
+                `<div>
+                     Colombia
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c6e3501d4321f7a57c0862b1c48959d3 = L.marker(
+                [-0.19, -78.5],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_ee19e51732d1d09274da7d214cbc0e30 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_302e6c85c321790fafec3167e6e87dd2 = $(`<div id="html_302e6c85c321790fafec3167e6e87dd2" style="width: 100.0%; height: 100.0%;"><b>Ecuador</b><br>Servicio Nacional de Gestión de Riesgos y Emergencias<br><i>SNGRE</i></div>`)[0];
+            popup_ee19e51732d1d09274da7d214cbc0e30.setContent(html_302e6c85c321790fafec3167e6e87dd2);
+        
+
+        marker_c6e3501d4321f7a57c0862b1c48959d3.bindPopup(popup_ee19e51732d1d09274da7d214cbc0e30)
+        ;
+
+        
+    
+    
+            marker_c6e3501d4321f7a57c0862b1c48959d3.bindTooltip(
+                `<div>
+                     Ecuador
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c98d642f6c57164baa8259ea79e07eec = L.marker(
+                [-25.3, -57.63],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_64da59a97a2c28575c7d191fa14df777 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_471c0d233c5f5aba8f35f24de2374771 = $(`<div id="html_471c0d233c5f5aba8f35f24de2374771" style="width: 100.0%; height: 100.0%;"><b>Paraguay</b><br>Secretaría de Emergencia Nacional<br><i>SEN</i></div>`)[0];
+            popup_64da59a97a2c28575c7d191fa14df777.setContent(html_471c0d233c5f5aba8f35f24de2374771);
+        
+
+        marker_c98d642f6c57164baa8259ea79e07eec.bindPopup(popup_64da59a97a2c28575c7d191fa14df777)
+        ;
+
+        
+    
+    
+            marker_c98d642f6c57164baa8259ea79e07eec.bindTooltip(
+                `<div>
+                     Paraguay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dd72cc1d74b9edd2e2df0173cc023df4 = L.marker(
+                [-12.05, -77.05],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_c2181919121bedfdff0d2962500f7b72 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0cb09fde41c35d7ec6ef756da9cbddb5 = $(`<div id="html_0cb09fde41c35d7ec6ef756da9cbddb5" style="width: 100.0%; height: 100.0%;"><b>Perú</b><br>Presidencia del Consejo de Ministros (ente rector del SINAGERD) / INDECI (respuesta) y CENEPRED (prevención)<br><i>PCM / INDECI / CENEPRED</i></div>`)[0];
+            popup_c2181919121bedfdff0d2962500f7b72.setContent(html_0cb09fde41c35d7ec6ef756da9cbddb5);
+        
+
+        marker_dd72cc1d74b9edd2e2df0173cc023df4.bindPopup(popup_c2181919121bedfdff0d2962500f7b72)
+        ;
+
+        
+    
+    
+            marker_dd72cc1d74b9edd2e2df0173cc023df4.bindTooltip(
+                `<div>
+                     Perú
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e10a9e41e6523ea1330f1611353d6fd5 = L.marker(
+                [-34.9, -56.19],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_5743fcd4a758552736c03778a59698bf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d316e4b7b4573f791882f5a507dcce4d = $(`<div id="html_d316e4b7b4573f791882f5a507dcce4d" style="width: 100.0%; height: 100.0%;"><b>Uruguay</b><br>Sistema Nacional de Emergencias<br><i>SINAE</i></div>`)[0];
+            popup_5743fcd4a758552736c03778a59698bf.setContent(html_d316e4b7b4573f791882f5a507dcce4d);
+        
+
+        marker_e10a9e41e6523ea1330f1611353d6fd5.bindPopup(popup_5743fcd4a758552736c03778a59698bf)
+        ;
+
+        
+    
+    
+            marker_e10a9e41e6523ea1330f1611353d6fd5.bindTooltip(
+                `<div>
+                     Uruguay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b16f0fe94510f022caae208b3b5f8e8b = L.marker(
+                [10.48, -66.9],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_5a41c4fb1e2252d2f71a0fe4f7508cc5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2fa2ec99412c36418bb4590fd6796d65 = $(`<div id="html_2fa2ec99412c36418bb4590fd6796d65" style="width: 100.0%; height: 100.0%;"><b>Venezuela</b><br>Dirección Nacional de Protección Civil y Administración de Desastres<br><i>PC Nacional</i></div>`)[0];
+            popup_5a41c4fb1e2252d2f71a0fe4f7508cc5.setContent(html_2fa2ec99412c36418bb4590fd6796d65);
+        
+
+        marker_b16f0fe94510f022caae208b3b5f8e8b.bindPopup(popup_5a41c4fb1e2252d2f71a0fe4f7508cc5)
+        ;
+
+        
+    
+    
+            marker_b16f0fe94510f022caae208b3b5f8e8b.bindTooltip(
+                `<div>
+                     Venezuela
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b93bceb2840e8b2ee42e13264afae4b2 = L.marker(
+                [17.5, -88.2],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_246b7ca46a0f492460febebb823576bd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b52f87145a7ae4d8bb36a450e1b05210 = $(`<div id="html_b52f87145a7ae4d8bb36a450e1b05210" style="width: 100.0%; height: 100.0%;"><b>Belice</b><br>National Emergency Management Organization<br><i>NEMO</i></div>`)[0];
+            popup_246b7ca46a0f492460febebb823576bd.setContent(html_b52f87145a7ae4d8bb36a450e1b05210);
+        
+
+        marker_b93bceb2840e8b2ee42e13264afae4b2.bindPopup(popup_246b7ca46a0f492460febebb823576bd)
+        ;
+
+        
+    
+    
+            marker_b93bceb2840e8b2ee42e13264afae4b2.bindTooltip(
+                `<div>
+                     Belice
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e72ee7eeb702dc5c3487a43352f87b96 = L.marker(
+                [9.93, -84.08],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_8ace8742dfe03083144ae1cd85a4d617 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8d60b7bc97da8989653de83570725c86 = $(`<div id="html_8d60b7bc97da8989653de83570725c86" style="width: 100.0%; height: 100.0%;"><b>Costa Rica</b><br>Comisión Nacional de Prevención de Riesgos y Atención de Emergencias<br><i>CNE</i></div>`)[0];
+            popup_8ace8742dfe03083144ae1cd85a4d617.setContent(html_8d60b7bc97da8989653de83570725c86);
+        
+
+        marker_e72ee7eeb702dc5c3487a43352f87b96.bindPopup(popup_8ace8742dfe03083144ae1cd85a4d617)
+        ;
+
+        
+    
+    
+            marker_e72ee7eeb702dc5c3487a43352f87b96.bindTooltip(
+                `<div>
+                     Costa Rica
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e2f51b811530d222cb73de4f84498313 = L.marker(
+                [13.7, -89.2],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_71ddd3d7d37891a27c346544207a49d8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f2f9e9d613710fbf3f67029d3a86fc7c = $(`<div id="html_f2f9e9d613710fbf3f67029d3a86fc7c" style="width: 100.0%; height: 100.0%;"><b>El Salvador</b><br>Dirección General de Protección Civil, Prevención y Mitigación de Desastres<br><i>Protección Civil</i></div>`)[0];
+            popup_71ddd3d7d37891a27c346544207a49d8.setContent(html_f2f9e9d613710fbf3f67029d3a86fc7c);
+        
+
+        marker_e2f51b811530d222cb73de4f84498313.bindPopup(popup_71ddd3d7d37891a27c346544207a49d8)
+        ;
+
+        
+    
+    
+            marker_e2f51b811530d222cb73de4f84498313.bindTooltip(
+                `<div>
+                     El Salvador
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_31ee74c18063380e9d8aa1d49748b070 = L.marker(
+                [14.62, -90.56],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_60bf36e4da8425c2988afd85021b9dae = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3049444f96b3777fd518e31bb3f533bb = $(`<div id="html_3049444f96b3777fd518e31bb3f533bb" style="width: 100.0%; height: 100.0%;"><b>Guatemala</b><br>Coordinadora Nacional para la Reducción de Desastres<br><i>CONRED</i></div>`)[0];
+            popup_60bf36e4da8425c2988afd85021b9dae.setContent(html_3049444f96b3777fd518e31bb3f533bb);
+        
+
+        marker_31ee74c18063380e9d8aa1d49748b070.bindPopup(popup_60bf36e4da8425c2988afd85021b9dae)
+        ;
+
+        
+    
+    
+            marker_31ee74c18063380e9d8aa1d49748b070.bindTooltip(
+                `<div>
+                     Guatemala
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2b9968b3437f127a31277405bccbd5c4 = L.marker(
+                [14.08, -87.22],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_2bad5814112a29a024d059b6d34cf140 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d03c0e1edd6be59e191df8d8017a0bd8 = $(`<div id="html_d03c0e1edd6be59e191df8d8017a0bd8" style="width: 100.0%; height: 100.0%;"><b>Honduras</b><br>Comisión Permanente de Contingencias / Secretaría de Estado en Gestión de Riesgos y Contingencias<br><i>COPECO</i></div>`)[0];
+            popup_2bad5814112a29a024d059b6d34cf140.setContent(html_d03c0e1edd6be59e191df8d8017a0bd8);
+        
+
+        marker_2b9968b3437f127a31277405bccbd5c4.bindPopup(popup_2bad5814112a29a024d059b6d34cf140)
+        ;
+
+        
+    
+    
+            marker_2b9968b3437f127a31277405bccbd5c4.bindTooltip(
+                `<div>
+                     Honduras
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e90f004f70280507623339eaed95f4ff = L.marker(
+                [19.43, -99.13],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_3732400c014b050201540f3a1e7e19f7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0849cad1fbf2da70a746fae74e55b1f1 = $(`<div id="html_0849cad1fbf2da70a746fae74e55b1f1" style="width: 100.0%; height: 100.0%;"><b>México</b><br>Coordinación Nacional de Protección Civil<br><i>CNPC</i></div>`)[0];
+            popup_3732400c014b050201540f3a1e7e19f7.setContent(html_0849cad1fbf2da70a746fae74e55b1f1);
+        
+
+        marker_e90f004f70280507623339eaed95f4ff.bindPopup(popup_3732400c014b050201540f3a1e7e19f7)
+        ;
+
+        
+    
+    
+            marker_e90f004f70280507623339eaed95f4ff.bindTooltip(
+                `<div>
+                     México
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_690b2647c1391fa5c73916120fe1834f = L.marker(
+                [12.14, -86.25],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_701a31a59d114fa9c8f75728c0234569 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_70ee44268f6b47dfe4a69d641cfc65c4 = $(`<div id="html_70ee44268f6b47dfe4a69d641cfc65c4" style="width: 100.0%; height: 100.0%;"><b>Nicaragua</b><br>Sistema Nacional para la Prevención, Mitigación y Atención de Desastres<br><i>SINAPRED</i></div>`)[0];
+            popup_701a31a59d114fa9c8f75728c0234569.setContent(html_70ee44268f6b47dfe4a69d641cfc65c4);
+        
+
+        marker_690b2647c1391fa5c73916120fe1834f.bindPopup(popup_701a31a59d114fa9c8f75728c0234569)
+        ;
+
+        
+    
+    
+            marker_690b2647c1391fa5c73916120fe1834f.bindTooltip(
+                `<div>
+                     Nicaragua
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_af333fbd1aeb56e08341995cfdb239e3 = L.marker(
+                [8.98, -79.52],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_efcac1f72a502350a44fcb3e01987e8c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_377f6ab8d11cf1e9627d8dc8f8a351eb = $(`<div id="html_377f6ab8d11cf1e9627d8dc8f8a351eb" style="width: 100.0%; height: 100.0%;"><b>Panamá</b><br>Sistema Nacional de Protección Civil<br><i>SINAPROC</i></div>`)[0];
+            popup_efcac1f72a502350a44fcb3e01987e8c.setContent(html_377f6ab8d11cf1e9627d8dc8f8a351eb);
+        
+
+        marker_af333fbd1aeb56e08341995cfdb239e3.bindPopup(popup_efcac1f72a502350a44fcb3e01987e8c)
+        ;
+
+        
+    
+    
+            marker_af333fbd1aeb56e08341995cfdb239e3.bindTooltip(
+                `<div>
+                     Panamá
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_60abb57823fc49adf6d53d826ae8759e = L.marker(
+                [18.48, -69.91],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_60d1e5ebf07d6d5c87c5bbb7771bc0eb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0c2d58856f69444f5ff3bb8b2b654473 = $(`<div id="html_0c2d58856f69444f5ff3bb8b2b654473" style="width: 100.0%; height: 100.0%;"><b>República Dominicana</b><br>Centro de Operaciones de Emergencias (articula el Sistema Nacional de Prevención, Mitigación y Respuesta)<br><i>COE</i></div>`)[0];
+            popup_60d1e5ebf07d6d5c87c5bbb7771bc0eb.setContent(html_0c2d58856f69444f5ff3bb8b2b654473);
+        
+
+        marker_60abb57823fc49adf6d53d826ae8759e.bindPopup(popup_60d1e5ebf07d6d5c87c5bbb7771bc0eb)
+        ;
+
+        
+    
+    
+            marker_60abb57823fc49adf6d53d826ae8759e.bindTooltip(
+                `<div>
+                     República Dominicana
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5808137f4100f7c6cfa934c8cbbccd3d = L.marker(
+                [23.12, -82.38],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_cb15931d26035a4b2fae4c0f5333190f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ced7568bd5015d1a97846fcbde37389f = $(`<div id="html_ced7568bd5015d1a97846fcbde37389f" style="width: 100.0%; height: 100.0%;"><b>Cuba</b><br>Estado Mayor Nacional de la Defensa Civil<br><i>EMNDC</i></div>`)[0];
+            popup_cb15931d26035a4b2fae4c0f5333190f.setContent(html_ced7568bd5015d1a97846fcbde37389f);
+        
+
+        marker_5808137f4100f7c6cfa934c8cbbccd3d.bindPopup(popup_cb15931d26035a4b2fae4c0f5333190f)
+        ;
+
+        
+    
+    
+            marker_5808137f4100f7c6cfa934c8cbbccd3d.bindTooltip(
+                `<div>
+                     Cuba
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7d9b6435d0ffd6ea20c7c148c8b09f13 = L.marker(
+                [18.54, -72.34],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_02fbb619278990ad520db8a7e45e0f5b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_167efcd62c41179bda84e016ee30176e = $(`<div id="html_167efcd62c41179bda84e016ee30176e" style="width: 100.0%; height: 100.0%;"><b>Haití</b><br>Direction Générale de la Protection Civile<br><i>DGPC</i></div>`)[0];
+            popup_02fbb619278990ad520db8a7e45e0f5b.setContent(html_167efcd62c41179bda84e016ee30176e);
+        
+
+        marker_7d9b6435d0ffd6ea20c7c148c8b09f13.bindPopup(popup_02fbb619278990ad520db8a7e45e0f5b)
+        ;
+
+        
+    
+    
+            marker_7d9b6435d0ffd6ea20c7c148c8b09f13.bindTooltip(
+                `<div>
+                     Haití
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bd82d885fc63e8c317e12038a02720c3 = L.marker(
+                [18.02, -76.8],
+                {}
+            ).addTo(map_cd12a7a14248e793c13f891d8aa297b0);
+        
+    
+        var popup_dba98839d6df688f63383211215aca18 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_21512921849c1d1766a309e404fdb0f2 = $(`<div id="html_21512921849c1d1766a309e404fdb0f2" style="width: 100.0%; height: 100.0%;"><b>Jamaica</b><br>Office of Disaster Preparedness and Emergency Management<br><i>ODPEM</i></div>`)[0];
+            popup_dba98839d6df688f63383211215aca18.setContent(html_21512921849c1d1766a309e404fdb0f2);
+        
+
+        marker_bd82d885fc63e8c317e12038a02720c3.bindPopup(popup_dba98839d6df688f63383211215aca18)
+        ;
+
+        
+    
+    
+            marker_bd82d885fc63e8c317e12038a02720c3.bindTooltip(
+                `<div>
+                     Jamaica
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
